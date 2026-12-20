@@ -1,21 +1,67 @@
-![MasterHead](https://media.licdn.com/dms/image/v2/D4D16AQHbD6f5zNSs3w/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1690052356563?e=2147483647&v=beta&t=shp3nWfqgozR594qlpqJraUTA21Mj-EeY-dADtmDUwY)
+![Java + Spring Boot](https://media.licdn.com/dms/image/v2/D4D16AQHbD6f5zNSs3w/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1690052356563?e=2147483647&v=beta&t=shp3nWfqgozR594qlpqJraUTA21Mj-EeY-dADtmDUwY)
+
 <h1 align="center">Hi 👋, I'm Ashraf Shaker</h1>
-<h3 align="center">A java backend developer from Egypt</h3>
-<img align= "right" alt="coding" width="400" src ="https://camo.githubusercontent.com/a615ccee1fede08a3322b260a6c9b09fa7c9d76bb410469650b284ebebcaef57/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f65382f66342f35332f65386634353334363961336563393765636433353464663436356437333931332e676966"></img>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ashrafshakerelbahalol&label=Profile%20views&color=0e75b6&style=flat" alt="ashrafshakerelbahalol" /> </p>
+<h3 align="center">Java Backend Developer · Spring Boot · Egypt</h3>
 
-- 📫 How to reach me **ashrafshakerelbahalol@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ashrafshakerelbahalol" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ashrafshakerelbahalol" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/ashrafshakerelbahalol"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ashrafshakerelbahalol@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ashrafshakerelbahalol&show_icons=true&locale=en&layout=compact" alt="ashrafshakerelbahalol" /></p>
+### 🧑‍💻 About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ashrafshakerelbahalol&show_icons=true&locale=en" alt="ashrafshakerelbahalol" /></p>
+- I build secure, well-structured **REST APIs** with Java and Spring Boot: authentication with Spring Security and JWT, role-based access, and MySQL schemas managed with Flyway.
+- I like designing systems before coding them: requirements, use cases, flowcharts and sequence diagrams. See [Vacation Tracking System](https://github.com/ashrafshakerelbahalol/Vacation-Tracking-System) and [Food Delivery](https://github.com/ashrafshakerelbahalol/Food-delivery).
+- 🌱 Currently exploring **RAG and LLM apps** with Python.
+- 📫 Open to backend roles and collaboration. Reach me at **ashrafshakerelbahalol@gmail.com**
 
+---
 
+### 🛠️ Tech stack
+
+**Backend**
+<br/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white" alt="Spring Security"/>
+<img src="https://img.shields.io/badge/Spring_Data_JPA-59666C?style=flat&logo=hibernate&logoColor=white" alt="Spring Data JPA"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+<img src="https://img.shields.io/badge/MapStruct-555555?style=flat" alt="MapStruct"/>
+
+**Data and tooling**
+<br/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle"/>
+<img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white" alt="Flyway"/>
+<img src="https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white" alt="Maven"/>
+<img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white" alt="JUnit 5"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"/>
+
+**Also worked with**
+<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++"/>
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Library Management System](https://github.com/ashrafshakerelbahalol/library-management-system) | Library REST API with Admin / Librarian / Staff roles, borrowing, due dates and fines | Spring Boot, Spring Security, JPA, MySQL, Flyway |
+| [Chatbox](https://github.com/ashrafshakerelbahalol/chatbox) | Chat app with password-protected rooms, JWT auth and message history | Spring Boot, Spring Security, JWT, MySQL, Flyway |
+| [Course Management System](https://github.com/ashrafshakerelbahalol/course-management-system) | Backend for trainers, trainees, courses, sessions and enrollments | Spring Boot, JPA, MapStruct, MySQL, JUnit |
+| [Vacation Tracking System](https://github.com/ashrafshakerelbahalol/Vacation-Tracking-System) | System design: requirements, actors, flowcharts and sequence diagrams | System design, UML |
+| [Food Delivery](https://github.com/ashrafshakerelbahalol/Food-delivery) | Use-case design for registration and login with OTP, account locking and JWT | System design, UML |
+
+---
+
+### 📊 Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=ashrafshakerelbahalol&layout=compact&hide=jupyter%20notebook,html&langs_count=6" alt="Most used languages"/>
